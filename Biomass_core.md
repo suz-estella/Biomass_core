@@ -1,6 +1,6 @@
 ---
 title: "LandR _Biomass_core_ Manual"
-date: "Last updated: 2026-11-24"
+date: "Last updated: 2026-11-27"
 output:
   bookdown::html_document2:
     toc: true
@@ -44,7 +44,7 @@ always_allow_html: true
 
 
 
-[![module-version-Badge](figures/moduleVersionBadge.png)](https://github.com/PredictiveEcology/Biomass_core57e5867448cfd6254d7a9e41070277a21d079fa0)
+[![module-version-Badge](figures/moduleVersionBadge.png)](https://github.com/suz-estella/Biomass_coree1b6c1f89298ab48eae92970785d18c7f4d6a4c3)
 
 [![Issues-badge](figures/issuesBadge.png)](https://github.com/PredictiveEcology/Biomass_core/issues)
 
